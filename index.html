@@ -9,29 +9,29 @@
 <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wdth,wght@75..125,300..800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#EEF2EF; --surface:#FFFFFF; --surface-2:#F5F8F6; --ink:#12241D; --muted:#5E6E67; --line:#DCE4DF;
-  --brand:#127A52; --brand-ink:#FFFFFF; --brand-soft:#DCF1E6; --band:#0E3326; --band-ink:#EAF5EF; --band-muted:#9CC3B0;
-  --accent:#D1386A; --accent-soft:#FBE4EC; --warn:#A35F00; --warn-soft:#FDF0DA;
-  --gold:#FBE3A6; --gold-ink:#6E4B00; --silver:#E2E8EC; --silver-ink:#3E4C55; --bronze:#F4D6C1; --bronze-ink:#7A3F17;
-  --focus:#2F7DD1; --shadow:0 1px 2px rgba(14,51,38,.06),0 12px 32px -18px rgba(14,51,38,.28);
+  --bg:#F1F7EC; --surface:#FFFFFF; --surface-2:#F3F8EF; --ink:#16301D; --muted:#557060; --line:#D5E5CF;
+  --brand:#2F7D32; --brand-ink:#FFFFFF; --brand-soft:#DCEFD5; --band:#1D5B2C; --band-ink:#F4FBF0; --band-muted:#C2E2B8;
+  --accent:#C4542B; --accent-soft:#FBE7DE; --warn:#8F5B00; --warn-soft:#FCF1D6;
+  --gold:#FBE7A2; --gold-ink:#6A4C00; --silver:#E3EAE5; --silver-ink:#3D4D43; --bronze:#F3D8C2; --bronze-ink:#7A3F17;
+  --focus:#6B8E00; --shadow:0 1px 2px rgba(29,91,44,.07),0 12px 32px -18px rgba(29,91,44,.30);
   --r-lg:18px; --r-md:12px; --r-sm:9px;
   --font:"Anek Bangla","Noto Sans Bengali","Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#0C1411; --surface:#141E1A; --surface-2:#1A2622; --ink:#E3EEE8; --muted:#94A69E; --line:#26342E;
-    --brand:#3FBF86; --brand-ink:#06150E; --brand-soft:#173327; --band:#091A13; --band-ink:#E3EEE8; --band-muted:#7FA895;
-    --accent:#F07A9E; --accent-soft:#3A1C27; --warn:#EDB45A; --warn-soft:#352914;
-    --gold:#4A3A12; --gold-ink:#FBDB8C; --silver:#2C363C; --silver-ink:#D5DEE4; --bronze:#43291A; --bronze-ink:#F2C3A0;
-    --focus:#79B4F2; --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px -18px rgba(0,0,0,.6);
+    --bg:#0C1710; --surface:#132218; --surface-2:#1A2E21; --ink:#E6F2E4; --muted:#9DB5A0; --line:#294232;
+    --brand:#7CCB6B; --brand-ink:#08200D; --brand-soft:#1E3A24; --band:#0A2413; --band-ink:#EDF7E9; --band-muted:#A5CB9F;
+    --accent:#FF9B6E; --accent-soft:#3D2517; --warn:#E9BC5C; --warn-soft:#352C14;
+    --gold:#4A3D12; --gold-ink:#FBE08C; --silver:#2A362F; --silver-ink:#D5E2D9; --bronze:#43291A; --bronze-ink:#F2C3A0;
+    --focus:#D6E86A; --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px -18px rgba(0,0,0,.6);
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0C1411; --surface:#141E1A; --surface-2:#1A2622; --ink:#E3EEE8; --muted:#94A69E; --line:#26342E;
-  --brand:#3FBF86; --brand-ink:#06150E; --brand-soft:#173327; --band:#091A13; --band-ink:#E3EEE8; --band-muted:#7FA895;
-  --accent:#F07A9E; --accent-soft:#3A1C27; --warn:#EDB45A; --warn-soft:#352914;
-  --gold:#4A3A12; --gold-ink:#FBDB8C; --silver:#2C363C; --silver-ink:#D5DEE4; --bronze:#43291A; --bronze-ink:#F2C3A0;
-  --focus:#79B4F2; --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px -18px rgba(0,0,0,.6);
+    --bg:#0C1710; --surface:#132218; --surface-2:#1A2E21; --ink:#E6F2E4; --muted:#9DB5A0; --line:#294232;
+    --brand:#7CCB6B; --brand-ink:#08200D; --brand-soft:#1E3A24; --band:#0A2413; --band-ink:#EDF7E9; --band-muted:#A5CB9F;
+    --accent:#FF9B6E; --accent-soft:#3D2517; --warn:#E9BC5C; --warn-soft:#352C14;
+    --gold:#4A3D12; --gold-ink:#FBE08C; --silver:#2A362F; --silver-ink:#D5E2D9; --bronze:#43291A; --bronze-ink:#F2C3A0;
+    --focus:#D6E86A; --shadow:0 1px 2px rgba(0,0,0,.3),0 12px 32px -18px rgba(0,0,0,.6);
 }
 *{box-sizing:border-box}
 html,body{margin:0}
@@ -43,9 +43,9 @@ button,input,textarea{font:inherit;color:inherit}
 
 /* ---------- header band ---------- */
 .band{background:var(--band);color:var(--band-ink);position:relative;overflow:hidden}
-.band::after{content:"";position:absolute;inset:0 0 0 auto;width:min(46vw,560px);opacity:.14;pointer-events:none;
-  background:radial-gradient(circle,currentColor 0 4px,transparent 4.6px) 0 0/30px 30px;
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%)}
+.band::after{content:"";position:absolute;inset:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cg fill='%23D8F5C8' fill-opacity='.14' stroke-opacity='.14'%3E%3Cg transform='translate(18 34) rotate(-32)'%3E%3Cpath d='M0 0C6-11 19-12 27-2C19 9 6 10 0 0Z'/%3E%3Cpath d='M-5 1L22-2' stroke='%23D8F5C8' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3Cg transform='translate(98 62) rotate(38) scale(.7)'%3E%3Cpath d='M0 0C6-11 19-12 27-2C19 9 6 10 0 0Z'/%3E%3Cpath d='M-5 1L22-2' stroke='%23D8F5C8' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3Cg transform='translate(48 116) rotate(12) scale(.85)'%3E%3Cpath d='M0 0C6-11 19-12 27-2C19 9 6 10 0 0Z'/%3E%3Cpath d='M-5 1L22-2' stroke='%23D8F5C8' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3Cg transform='translate(122 136) rotate(-58) scale(.6)'%3E%3Cpath d='M0 0C6-11 19-12 27-2C19 9 6 10 0 0Z'/%3E%3Cpath d='M-5 1L22-2' stroke='%23D8F5C8' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.band{background-image:linear-gradient(115deg,transparent 35%,rgba(124,190,70,.28))}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cg fill='%233E8E41' fill-opacity='.11' stroke-opacity='.11'%3E%3Cg transform='translate(18 34) rotate(-32)'%3E%3Cpath d='M0 0C6-11 19-12 27-2C19 9 6 10 0 0Z'/%3E%3Cpath d='M-5 1L22-2' stroke='%233E8E41' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3Cg transform='translate(98 62) rotate(38) scale(.7)'%3E%3Cpath d='M0 0C6-11 19-12 27-2C19 9 6 10 0 0Z'/%3E%3Cpath d='M-5 1L22-2' stroke='%233E8E41' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3Cg transform='translate(48 116) rotate(12) scale(.85)'%3E%3Cpath d='M0 0C6-11 19-12 27-2C19 9 6 10 0 0Z'/%3E%3Cpath d='M-5 1L22-2' stroke='%233E8E41' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3Cg transform='translate(122 136) rotate(-58) scale(.6)'%3E%3Cpath d='M0 0C6-11 19-12 27-2C19 9 6 10 0 0Z'/%3E%3Cpath d='M-5 1L22-2' stroke='%233E8E41' stroke-width='1.3' fill='none'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
 .band-inner{max-width:1320px;margin:0 auto;padding:26px 24px 92px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;position:relative;z-index:1}
 .band.compact .band-inner{padding-bottom:26px}
 .brand{display:flex;align-items:center;gap:14px}
@@ -279,7 +279,7 @@ td.x input{width:16px;height:16px;accent-color:var(--accent);cursor:pointer}
     <ol class="howto">
       <li><b>ফাইল দিন</b>নাম, রোল, শাখা আর MCQ প্রশ্ন নিজে থেকেই চিনে নেবে।</li>
       <li><b>লিখিত নম্বর বসান</b>Excel থেকে রোল ও নম্বরের দুই কলাম একসাথে পেস্ট করুন, বা একটা একটা করে লিখুন।</li>
-      <li><b>ফাইল নামান</b>ছাত্রদের দেওয়ার Excel রেজাল্ট, আর ওয়েবসাইটে দেওয়ার CSV।</li>
+      <li><b>ফাইল নামান</b>ছাত্রদের দেওয়ার Excel রেজাল্ট, প্রিন্টের জন্য PDF, আর ওয়েবসাইটে দেওয়ার CSV।</li>
     </ol>
   </section>
 
@@ -356,6 +356,10 @@ td.x input{width:16px;height:16px;accent-color:var(--accent);cursor:pointer}
             <button class="pill-btn" id="download" type="button">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 10l6 6 6-6"/><path d="M4 18v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1"/></svg>
               Excel ডাউনলোড
+            </button>
+            <button class="btn" id="downloadPdf" type="button" title="প্রিন্ট বা শেয়ার করার জন্য PDF ফাইল">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l6 6v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v6h6M12 12v6M9 15l3 3 3-3"/></svg>
+              PDF ডাউনলোড
             </button>
             <button class="btn" id="downloadCsv" type="button" title="ওয়েবসাইটে দেওয়ার জন্য CSV ফাইল">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a2 2 0 0 1 2-2h8l6 6v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2"/><path d="M14 3v6h6"/><path d="M3 12h9"/><path d="m9 9 3 3-3 3"/></svg>
@@ -1044,6 +1048,91 @@ https://github.com/nodeca/pako/blob/main/LICENSE
       if (await saveFile(blob, safeName('.xlsx'))) S.downloaded = true;
       setProgress();
     } catch(e){ toast('ফাইল তৈরি করতে সমস্যা হয়েছে: ' + (e && e.message ? e.message : e), true); }
+    finally { btn.disabled = false; }
+  });
+
+
+  // ---------- PDF ----------
+  // পেজগুলো canvas-এ আঁকা হয়, তাই বাংলা যুক্তাক্ষর ঠিক থাকে।
+  async function buildPdf(state){
+    const { included } = RS.compute(state);
+    const F = '"Anek Bangla","Noto Sans Bengali","Hind Siliguri",sans-serif';
+    try { await Promise.all([400, 700].map((w) => document.fonts.load(`${w} 24px "Anek Bangla"`, 'বাংলা Aa1'))); } catch(e){}
+    const W = 1240, H = 1754, M = 50, ROW = 44, PER = 32;
+    const cols = [['Position',100],['Student Name',300],['Roll',130],['Total Ans',90],['Correct',90],['Wrong',80],['Negative',95],['MCQ',80],['Written',90],['Total',85]];
+    const pages = Math.max(1, Math.ceil(included.length / PER)), images = [];
+    for (let p = 0; p < pages; p++){
+      const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+      const g = cv.getContext('2d');
+      g.fillStyle = '#fff'; g.fillRect(0, 0, W, H);
+      const box = (x, y, w, h, c) => { g.fillStyle = c; g.fillRect(x, y, w, h); };
+      const text = (t, x, y, w, size, bold, color, left) => {
+        g.font = `${bold ? 700 : 400} ${size}px ${F}`; g.fillStyle = color;
+        g.textAlign = left ? 'left' : 'center'; g.textBaseline = 'middle';
+        g.fillText(String(t), left ? x + 10 : x + w / 2, y, w - 14);
+      };
+      box(M, M, W - 2 * M, 100, '#1D5B2C');
+      text(state.title || 'Result', M, M + 52, W - 2 * M, 42, true, '#fff');
+      let y = M + 120, x = M;
+      box(M, y, W - 2 * M, ROW, '#DCEFD5');
+      cols.forEach(([h, w], i) => { text(h, x, y + ROW / 2, w, 19, true, '#16301D', i === 1); x += w; });
+      y += ROW;
+      included.slice(p * PER, (p + 1) * PER).forEach((r, n) => {
+        if (n % 2) box(M, y, W - 2 * M, ROW, '#F3F8EF');
+        const v = [RS.ordinal(r.position), r.s.name, r.s.roll, r.totalAns, fmt(r.correct), r.wrong, fmt(r.neg), fmt(r.mcq), fmt(r.written), fmt(r.total)];
+        x = M;
+        cols.forEach(([, w], i) => { text(v[i], x, y + ROW / 2, w, 20, i === 0 || i === 9, '#16301D', i === 1); x += w; });
+        box(M, y + ROW - 1, W - 2 * M, 1, '#C9DEC2');
+        y += ROW;
+      });
+      // পাতার জলছাপ
+      g.save(); g.globalAlpha = .07; g.fillStyle = '#2F7D32'; g.strokeStyle = '#2F7D32'; g.lineWidth = 1.5;
+      for (let ly = 240, row = 0; ly < H - 60; ly += 190, row++){
+        for (let lx = 100 + (row % 2) * 110; lx < W - 60; lx += 230){
+          g.save(); g.translate(lx, ly); g.rotate(((lx + ly) % 7 - 3) * .25);
+          g.beginPath(); g.moveTo(0, 0); g.bezierCurveTo(12, -22, 38, -24, 54, -4); g.bezierCurveTo(38, 18, 12, 20, 0, 0); g.fill();
+          g.beginPath(); g.moveTo(-10, 2); g.lineTo(44, -4); g.stroke(); g.restore();
+        }
+      }
+      g.restore();
+      text(`Page ${p + 1} / ${pages}`, M, H - 34, W - 2 * M, 18, false, '#557060');
+      const bin = atob(cv.toDataURL('image/jpeg', .92).split(',')[1]);
+      images.push(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
+    }
+    return pdfFromImages(images, W, H);
+  }
+  function pdfFromImages(images, W, H){
+    const enc = new TextEncoder(), parts = [], offsets = [];
+    let len = 0;
+    const put = (d) => { const b = typeof d === 'string' ? enc.encode(d) : d; parts.push(b); len += b.length; };
+    const obj = (id, dict, stream) => {
+      offsets[id] = len; put(`${id} 0 obj\n${dict}\n`);
+      if (stream){ put('stream\n'); put(stream); put('\nendstream\n'); }
+      put('endobj\n');
+    };
+    put('%PDF-1.4\n');
+    obj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+    obj(2, `<< /Type /Pages /Count ${images.length} /Kids [${images.map((_, i) => `${3 + i * 3} 0 R`).join(' ')}] >>`);
+    images.forEach((img, i) => {
+      const id = 3 + i * 3, draw = 'q 595 0 0 842 0 0 cm /Im0 Do Q';
+      obj(id, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im0 ${id + 2} 0 R >> >> /Contents ${id + 1} 0 R >>`);
+      obj(id + 1, `<< /Length ${draw.length} >>`, draw);
+      obj(id + 2, `<< /Type /XObject /Subtype /Image /Width ${W} /Height ${H} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${img.length} >>`, img);
+    });
+    const count = 3 + images.length * 3, xref = len;
+    put(`xref\n0 ${count}\n0000000000 65535 f \n`);
+    for (let i = 1; i < count; i++) put(`${String(offsets[i]).padStart(10, '0')} 00000 n \n`);
+    put(`trailer\n<< /Size ${count} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF`);
+    return new Blob(parts, { type: 'application/pdf' });
+  }
+
+  $('downloadPdf').addEventListener('click', async () => {
+    if (!readyToDownload()) return;
+    const btn = $('downloadPdf'); btn.disabled = true;
+    try {
+      if (await saveFile(await buildPdf(S), safeName('.pdf'))) S.downloaded = true;
+      setProgress();
+    } catch(e){ toast('PDF তৈরি করতে সমস্যা হয়েছে: ' + (e && e.message ? e.message : e), true); }
     finally { btn.disabled = false; }
   });
 
